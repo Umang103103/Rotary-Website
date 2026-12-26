@@ -15,8 +15,8 @@
   --color-border: #e5e1da;
 
   /* Typography */
-  --font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
-    sans-serif;
+  --font-family:
+    "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-size-base: 16px;
   --line-height-base: 1.6;
 
@@ -165,7 +165,9 @@ body:not(.home-page) .main-content {
   left: 0;
   right: 0;
   padding: 1.5rem 0;
-  transition: transform 0.3s ease, opacity 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
   background-color: transparent;
   z-index: 1000;
 }
@@ -259,7 +261,9 @@ body:not(.home-page) .menu-icon span {
   justify-content: center;
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.4s ease, visibility 0.4s ease;
+  transition:
+    opacity 0.4s ease,
+    visibility 0.4s ease;
 }
 
 .fullscreen-menu.open {
@@ -1894,4 +1898,8 @@ body:not(.home-page) .menu-icon span {
 
 .shadow-lg {
   box-shadow: var(--shadow-lg);
+}
+.hero-image-section,
+.hero-image {
+  border-radius: 0 !important;
 }
